@@ -1,0 +1,22 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>dashboard</title>
+</head>
+<body ng-app="homeapp" ng-controller="DashboardController" data-ng-init="init()">
+    <div>
+        <h2>Dashboard</h2>
+        <input type="button" value="Logout" ng-click="logout()" />
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+    <script src="~/Scripts/AngularController/DashboardController.js"></script>
+</body>
+</html>
